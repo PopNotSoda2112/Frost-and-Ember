@@ -91,6 +91,8 @@ Characters who choose The Star are the exception, and begin without a token, a T
 - **Rested bonus.** While you actively play one character, your other characters on the same account rest, banking 1.0 skill point of rest an hour, up to 5.0. A rested character's skill gains each give an extra 0.1 until the rest is used up, within the usual skill caps. Standing idle for more than 10 minutes doesn't count, and you can turn it off in `[help` → Settings to save your rest for later.
 - **Shared Moongates.** Switch this on in `[help` → Settings and a character's moongates also lead to the lands your other characters on the same account have discovered. The Bottle World of Kuldar and the Black Knight's Vault still need the character's own discovery, because a character can be stranded there. Avatar characters and evil monster races only use their own discoveries.
 - **Stat gains** have no waiting time between gains, but are more difficult to gain.
+- **Weapons train their skills.** Besides Tactics and Anatomy, hitting with samurai swords trains Bushido, ninja weapons train Ninjitsu, knightly swords and maces train Knightship, axes train Lumberjacking, and pickaxes and shovels train Mining. Each skill's description in `[skill` lists its weapons.
+- **Pets train Taming.** You can gain Taming when your pets help kill creatures, as well as from taming and pet level-ups. You'll need pets that are harder to tame as your skill rises, and henchmen don't count.
 - **NPCs can teach** secondary skills as well as main skills.
 - **Stealing, Snooping and Begging** are main skills, so they count toward your total skill cap.
 - **Humans** get a larger combined stat allowance as they level (up to +25), 250 Luck, and a 5-point higher maximum in every resistance. Every other race already had bonuses of its own, and Humans were the only one without any, so these give them their own reason to be chosen.
@@ -199,6 +201,7 @@ Characters who choose The Star are the exception, and begin without a token, a T
 ## Loot, gold and selling
 
 - **Loot drops as gold.** Copper, silver, gems and nuggets you already own convert to gold automatically. The Underworld's jewels and the crystals of the Mines of Morinia are still local currencies.
+- **Artifact alerts** let you know, with a message and a sound, when a creature's remains or a chest you find in a dungeon or out in the world has an artifact inside. You can turn them off in `[help` → Settings.
 - Merchants identify things for **200 gold each**, paid from your backpack first and then your bank. Choose **Identify**, and a window lists everything in your backpack that they can appraise. Untick anything you want to leave, and they'll also tell you who can do the rest. You can also identify things yourself with Mercantile, Arms Lore or Tasting. Use the skill on a bag to try everything in it, or switch on Auto Identify in `[help` → Settings. Relics, such as paintings and vases, have their own Auto Identify setting, because a failed attempt leaves them nearly worthless.
 - Merchants appraise by family, so you rarely need more than two stops. Smiths, tailors, leather and wood workers, jewellers, bards, provisioners and merchants handle all weapons, armour, clothing and jewellery. Mages, alchemists, herbalists, enchanters, sages and scribes handle potions, reagents, scrolls, wands and artefacts. Bankers, minters, provisioners and merchants value coins and trade goods, and sages, scribes and librarians decipher coded parchments.
 - **Every vendor will buy almost anything,** but they only pay a fair price for goods in their own trade. Anything else fetches a token amount, plus whatever its magic properties are worth. Guildmasters pay the full price for everything, so they're the best place to sell. Body parts are the exception: only necromancers, witches and undertakers buy them. Valuables such as house and boat deeds and ethereal mounts only sell where they're traded, so take a boat deed to a shipwright and a house deed to a real estate broker. A soulstone that holds a skill never sells. Selling 100 gold or more to any vendor or guildmaster can train Mercantile, and so can buying.
@@ -267,7 +270,7 @@ Press the **Treasury** button in `[help` at any time for the full explanation of
 - **Scout:** work in Easy and Normal dungeons.
 - **Adventurer:** work in Difficult and Challenging dungeons.
 - **Perilous:** work against the strongest creatures in Hard and Deadly dungeons. You only see Perilous jobs once you've discovered a land that has those dungeons.
-- **Jobs and payment:** a job is a hunt, a purge or a recovery. Each one offers an optional Swift or Deathless challenge for a 25% bonus. When you've finished, choose your payment: gold, expedition supplies, or a treasure map.
+- **Jobs and payment:** a job is a hunt, a purge or a recovery. Each one offers an optional Swift or Deathless challenge for a 25% bonus. When you've finished, choose your payment: gold, a commendation (half the gold, with a larger award of fame and karma), or a treasure map.
 
 ![The Royal Expeditionary Society's job board](images/society-requests.png)
 
