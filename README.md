@@ -247,7 +247,7 @@ Characters who choose The Star are the exception, and begin without a token, a T
 
 **One bank for your whole account.**
 - Your bank gold is kept in an account ledger that all your characters share.
-- Your **bank items are shared too.** Whichever of your characters opens the bank sees everything your account has stored. The exception is items bound to one character, such as quest items, which stay with that character.
+- Your **bank items are shared too.** Whichever of your characters opens the bank sees everything your account has stored. The exception is items bound to one character, such as quest items, which stay with that character. Artifacts share like anything else, even ones that name who found them.
 - Bank vaults now hold 1000 items with no weight limits.
 
 **Housing.** Each account can own as many houses as it likes.
