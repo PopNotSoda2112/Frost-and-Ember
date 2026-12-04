@@ -110,6 +110,7 @@ Characters who choose The Star are the exception, and begin without a token, a T
 - A plain starter suit gives roughly **12 physical** in leather, **17** in studded, **21** in ringmail and **30** in plate. Every armour piece also adds a little to each elemental resistance.
 - Better metals and leathers, and exceptional craftsmanship, raise this considerably. A top-quality exceptional suit reaches well into the 50s and 60s, leaving room for jewellery, clothing and spells to finish the job.
 - **Ordinary clothing** gives +1 to each elemental resistance per piece, but no physical. Clothing never wears out.
+- **Anyone can wear anything.** Armour and clothing made for women or for men can be worn by any character.
 
 **Magic Resistance** no longer raises your resistances. Instead, it protects you from harmful effects:
 - At 100 skill, you have a **30% chance to shrug off** a curse, paralysis, freeze, web, sleep, fear, confusion, mana drain or poison entirely. The chance is 0.3% per point.
@@ -210,6 +211,7 @@ Characters who choose The Star are the exception, and begin without a token, a T
 
 - **Selling a container:** drop a bag or other container on a merchant, and a sell window lists everything inside that they'll buy, already ticked. Untick anything you want to keep, then press Sell. You can switch to the classic sell window in `[help` → Container Sell.
 - **Black markets:** many merchants have a **Black Market** option with rare-material goods from their trade. Magic merchants also keep small lots of hard-to-find scrolls, brews and potions, and herbalists keep rare plants. Their stock changes at each restock, and scrolls bought this way can't be added to a spellbook.
+- **Transmogrify:** click a piece of gear in your backpack and choose **Transmogrify: Consume** to destroy it and add its look to your account's wardrobe. Click other gear of the same kind and choose **Transmogrify: Change Appearance** to give it that look, or type `[wardrobe` to see your collection. It only changes how the item looks, and the look goes back if the item leaves your hands.
 
 - **Trading gold:** to trade with another player, click them and choose **Trade**, type `[Trade` and target them, or drop an item on them. A gold window opens beside the trade window. It shows your own gold, in your backpack and your bank. Type what you want to give and press **Set**, and a check for that amount appears on your side of the trade, so you both see it. Your gold stays where it is until the trade completes, and if the trade is cancelled the check simply disappears. Setting an amount clears both checkmarks, so check the trade again before accepting. When you both accept, the gold comes from your backpack first and then your bank, and goes into the other player's bank.
 
@@ -306,6 +308,7 @@ Press the **Treasury** button in `[help` at any time for the full explanation of
 | `[TreasuryLeave` | Leave your treasury. Your gold and items stay in it. |
 | `[toolbars` | Your spell bars: set them up, open them, or have them open when you log in. |
 | `[music` | The music playlist. Pick the songs you like, including three Frost and Ember tracks, and turn on **Use Playlist** to hear them as you travel. |
+| `[wardrobe` | Your account's wardrobe of collected looks, to change how your gear looks. |
 
 ---
 
