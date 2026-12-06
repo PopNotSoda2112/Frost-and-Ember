@@ -95,7 +95,7 @@ Characters who choose The Star are the exception, and begin without a token, a T
 - **Pets train Taming.** You can gain Taming when your pets help kill creatures, as well as from taming and pet level-ups. You'll need pets that are harder to tame as your skill rises, and henchmen don't count.
 - **NPCs can teach** secondary skills as well as main skills.
 - **Stealing, Snooping and Begging** are main skills, so they count toward your total skill cap.
-- **Humans** get a larger combined stat allowance as they level (up to +25), 250 Luck, and a 5-point higher maximum in every resistance. Every other race already had bonuses of its own, and Humans were the only one without any, so these give them their own reason to be chosen.
+- **Humans** get a larger combined stat allowance as they level (up to +25), 250 Luck, and a 5-point higher maximum in every resistance. They keep the allowance from the highest level they've reached, even after spending fame or karma. Every other race already had bonuses of its own, and Humans were the only one without any, so these give them their own reason to be chosen.
 
 ![Choosing Human at the gypsy, with its three bonuses](images/human-race-bonuses.png)
 
