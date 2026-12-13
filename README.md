@@ -322,6 +322,7 @@ The server is free to download and run, for yourself or for a group of friends. 
 - **Your owner account:** run the very first start in a visible console window, because the server asks there whether to create the owner account. Answer yes and choose a name and a strong password before anyone logs in. The server also makes a ready-made admin character, Dungeon Master, on that account, and any other character you make on it is an ordinary player. Players' accounts are then created automatically the first time they log in.
 - **Pointing a client at your server:** set `"ip"` in the client's `Profiles/Settings/frost-and-ember.json` to your server's address.
 - **Updating:** when a new version comes out, replace the server's files but keep your `Saves` folder and your own `Info/Scripts/Settings.cs`.
+- **Starting over:** to begin again with a fresh world, stop the server and replace its `Saves` folder with the one from a freshly unpacked server package. This removes every account and character too.
 
 The server package's README covers saving, backups and changing the game's settings.
 
