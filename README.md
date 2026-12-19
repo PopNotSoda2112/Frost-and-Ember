@@ -2,7 +2,7 @@
 
 Welcome to Frost and Ember, an Ultima Online shard, a fork of Ultima: Memento by Tsai. You'll find the classic sprawling world you know, along with a new story to uncover, a lot of quality-of-life improvements and a reworked balance across crafting, combat and character progression. This guide covers what's different here and how to get started.
 
-Come and say hello on our Discord: https://discord.gg/8rrFctabY
+Come and say hello on our Discord: https://discord.gg/JHSqAcf7XW
 
 ## Downloads
 
